@@ -1,0 +1,20 @@
+# ---------- 新增图书测试数据 ----------
+create_books:
+  - title: "Python自动化测试实战"
+    description: "一本关于pytest+requests的实战教程"
+    pageCount: 350
+    excerpt: "本书介绍了接口自动化测试的完整流程..."
+    publishDate: "2026-01-15T00:00:00"
+  - title: "软件测试从入门到精通"
+    description: "全面覆盖功能测试和自动化测试"
+    pageCount: 500
+    excerpt: "适合零基础入门的测试教程..."
+    publishDate: "2026-03-20T00:00:00"
+
+# ---------- 更新图书测试数据 ----------
+update_book:
+  title: "图书信息已更新"
+  description: "更新后的描述"
+  pageCount: 999
+  excerpt: "更新后的摘要..."
+  publishDate: "2026-12-31T00:00:00"

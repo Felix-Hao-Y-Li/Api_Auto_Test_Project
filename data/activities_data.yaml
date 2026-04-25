@@ -1,0 +1,14 @@
+# ---------- 新增活动测试数据 ----------
+create_activities:
+  - title: "学习pytest框架"
+    dueDate: "2026-06-01T00:00:00"
+    completed: false
+  - title: "编写接口自动化用例"
+    dueDate: "2026-07-15T00:00:00"
+    completed: true
+
+# ---------- 更新活动测试数据 ----------
+update_activity:
+  title: "活动已更新"
+  dueDate: "2026-12-31T00:00:00"
+  completed: true

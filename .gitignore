@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+report/
+allure-report/
+log/
+reports/
+logs/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+*.md
+!README.md
+Web Auto Test Project/
+.chrome-print-profile/
+.edge-print-profile/
+resume_software_test_one_page.*

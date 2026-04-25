@@ -1,0 +1,11 @@
+# ---------- 新增用户测试数据 ----------
+create_users:
+  - userName: "testuser01"
+    password: "Test@123456"
+  - userName: "testuser02"
+    password: "Pass@654321"
+
+# ---------- 更新用户测试数据 ----------
+update_user:
+  userName: "updated_user"
+  password: "NewPass@2026"
